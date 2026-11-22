@@ -1,0 +1,6 @@
+{
+  "name": "AlbumAPI Lab — Music Album REST & mockapi.py Workbench",
+  "description": "Interactive REST API workbench and Python requests lab for testing GET, POST, PUT, and DELETE operations on a Music Album MockAPI resource.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
